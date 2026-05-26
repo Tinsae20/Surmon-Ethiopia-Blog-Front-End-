@@ -1,6 +1,6 @@
 # Surmon Ethiopia Blog Frontend
 
-![Surmon Ethiopia Blog Preview](./screenshot.svg)
+![Surmon Ethiopia Blog Preview](./image.png)
 
 A modern Next.js frontend for the NestJS blog REST API. This app displays featured posts, categories, tags, and the latest blog feed with Tailwind CSS styling.
 
