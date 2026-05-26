@@ -1,0 +1,44 @@
+<svg width="1200" height="650" viewBox="0 0 1200 650" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="650" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0f172a" />
+      <stop offset="1" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff" stop-opacity="0.95" />
+      <stop offset="1" stop-color="#e5e7eb" stop-opacity="0.9" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="650" rx="30" fill="url(#bg)" />
+  <rect x="40" y="36" width="1120" height="120" rx="24" fill="rgba(255,255,255,0.08)" stroke="#ffffff" stroke-opacity="0.14" />
+  <text x="80" y="88" fill="#ffffff" font-family="Inter, sans-serif" font-size="34" font-weight="700">Surmon Ethiopia Blog</text>
+  <text x="80" y="124" fill="#d1d5db" font-family="Inter, sans-serif" font-size="18">Next.js frontend for NestJS blog REST API with featured posts, tags, and categories.</text>
+
+  <rect x="40" y="180" width="720" height="128" rx="20" fill="url(#card)" />
+  <text x="64" y="225" fill="#111827" font-family="Inter, sans-serif" font-size="20" font-weight="700">Featured Article</text>
+  <rect x="64" y="242" width="220" height="22" rx="12" fill="#e2e8f0" />
+  <rect x="64" y="276" width="548" height="22" rx="12" fill="#e2e8f0" />
+  <rect x="64" y="308" width="410" height="22" rx="12" fill="#e2e8f0" />
+  <rect x="64" y="342" width="160" height="44" rx="12" fill="#0f172a" />
+  <text x="88" y="372" fill="#ffffff" font-family="Inter, sans-serif" font-size="16" font-weight="700">Read article</text>
+
+  <rect x="40" y="330" width="420" height="176" rx="24" fill="rgba(255,255,255,0.08)" stroke="#ffffff" stroke-opacity="0.12" />
+  <text x="64" y="368" fill="#f8fafc" font-family="Inter, sans-serif" font-size="16" font-weight="600">Popular tags</text>
+  <rect x="64" y="390" width="112" height="36" rx="18" fill="#e2e8f0" />
+  <rect x="186" y="390" width="150" height="36" rx="18" fill="#e2e8f0" />
+  <rect x="352" y="390" width="112" height="36" rx="18" fill="#e2e8f0" />
+  <rect x="64" y="438" width="112" height="36" rx="18" fill="#e2e8f0" />
+  <rect x="186" y="438" width="150" height="36" rx="18" fill="#e2e8f0" />
+
+  <rect x="780" y="180" width="380" height="326" rx="24" fill="rgba(255,255,255,0.08)" stroke="#ffffff" stroke-opacity="0.14" />
+  <text x="810" y="226" fill="#f8fafc" font-family="Inter, sans-serif" font-size="20" font-weight="700">Latest Posts</text>
+  <rect x="810" y="250" width="330" height="28" rx="14" fill="#e2e8f0" />
+  <rect x="810" y="292" width="330" height="28" rx="14" fill="#e2e8f0" />
+  <rect x="810" y="334" width="330" height="28" rx="14" fill="#e2e8f0" />
+  <rect x="810" y="376" width="330" height="28" rx="14" fill="#e2e8f0" />
+  <rect x="810" y="418" width="330" height="28" rx="14" fill="#e2e8f0" />
+
+  <rect x="40" y="530" width="1120" height="84" rx="24" fill="rgba(255,255,255,0.08)" stroke="#ffffff" stroke-opacity="0.12" />
+  <text x="64" y="568" fill="#f8fafc" font-family="Inter, sans-serif" font-size="18" font-weight="700">Tech stack</text>
+  <text x="64" y="594" fill="#d1d5db" font-family="Inter, sans-serif" font-size="14">Next.js · React · TypeScript · Tailwind CSS · ESLint · API Integration</text>
+</svg>
